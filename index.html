@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetConnect | Find Your Friend</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <span class="logo-icon"><i data-lucide="paw-print"></i></span>
+        PetConnect
+    </a>
+
+    <nav>
+        <a class="active" href="index.html">Home</a>
+        <a href="animals.html">Animals</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <a href="signup.html" class="btn btn-small">Sign Up</a>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">GIVE LOVE, FIND LOVE</span>
+            <h1>A friend for life is waiting for you.</h1>
+            <p>
+                Every animal deserves a loving home. Meet your future
+                companion and give them a second chance at happiness.
+            </p>
+            <a href="animals.html" class="btn">Discover Our Animals</a>
+        </div>
+    </section>
+
+    <section id="animaux" class="section animals-section">
+        <div class="section-heading">
+            <span class="eyebrow">FIND YOUR COMPANION</span>
+            <h2>Meet Our Lovely Animals</h2>
+            <p>Discover some of our adorable animals waiting for a family.</p>
+        </div>
+
+        <div id="animals-container" class="animals-grid"></div>
+
+        <div class="center">
+            <a href="animals.html" class="btn btn-outline">
+                View All Animals <i data-lucide="arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <section class="about-preview">
+        <div>
+            <span class="eyebrow">ABOUT PETCONNECT</span>
+            <h2>Every animal deserves a loving home.</h2>
+            <p>
+                PetConnect helps people discover animals looking for a family.
+                Our goal is to encourage responsible adoption and create
+                lasting friendships.
+            </p>
+            <a href="about.html" class="btn">Learn More</a>
+        </div>
+
+        <div class="about-icon">
+            <i data-lucide="heart-handshake"></i>
+        </div>
+    </section>
+
+    <section class="contact-preview">
+        <h2>Ready to welcome a new friend?</h2>
+        <p>Contact us to learn more about the adoption process.</p>
+        <a href="contact.html" class="btn btn-light">Contact Us</a>
+    </section>
+</main>
+
+<!-- ADOPTION POPUP -->
+<div id="adoption-form" class="adoption-overlay">
+    <div class="adoption-box">
+        <a href="#" class="close-modal">&times;</a>
+
+        <span class="eyebrow">START YOUR ADOPTION JOURNEY</span>
+        <h2>Adoption Request</h2>
+
+        <p class="adoption-description">
+            Fill in this form to start your adoption journey.
+        </p>
+
+        <form action="#" method="post">
+            <label for="animal-name-home">Animal Name</label>
+            <input
+                type="text"
+                id="animal-name-home"
+                name="animal"
+                placeholder="Enter the animal's name"
+                required
+            >
+
+            <label for="adopter-name-home">Full Name</label>
+            <input
+                type="text"
+                id="adopter-name-home"
+                name="name"
+                placeholder="Your full name"
+                required
+            >
+
+            <label for="adopter-email-home">Email Address</label>
+            <input
+                type="email"
+                id="adopter-email-home"
+                name="email"
+                placeholder="Your email"
+                required
+            >
+
+            <label for="adopter-phone-home">Phone Number</label>
+            <input
+                type="tel"
+                id="adopter-phone-home"
+                name="phone"
+                placeholder="Your phone number"
+                required
+            >
+
+            <label for="adoption-reason-home">Why do you want to adopt?</label>
+            <textarea
+                id="adoption-reason-home"
+                name="reason"
+                rows="4"
+                placeholder="Tell us why..."
+                required
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Send Adoption Request
+            </button>
+        </form>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <a href="index.html" class="logo footer-logo">
+        <span class="logo-icon"><i data-lucide="paw-print"></i></span>
+        PetConnect
+    </a>
+    <p>Give love. Find love. Adopt.</p>
+    <p class="copyright">© 2026 PetConnect. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>

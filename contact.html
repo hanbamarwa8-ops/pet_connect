@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | PetConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <span class="logo-icon"><i data-lucide="paw-print"></i></span>
+        PetConnect
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="animals.html">Animals</a>
+        <a href="about.html">About Us</a>
+        <a class="active" href="contact.html">Contact Us</a>
+    </nav>
+
+    <a href="signup.html" class="btn btn-small">Sign Up</a>
+</header>
+
+<main>
+    <section class="page-banner">
+        <span class="eyebrow">WE ARE HERE TO HELP</span>
+        <h1>Contact Us</h1>
+        <p>Have a question about adoption? Send us a message.</p>
+    </section>
+
+    <section class="contact-layout">
+        <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>We would be happy to answer your questions.</p>
+
+            <p><i data-lucide="mail"></i> contact@petconnect.com</p>
+            <p><i data-lucide="phone"></i> +216 00 000 000</p>
+            <p><i data-lucide="map-pin"></i> Tunisia</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Your email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Message subject" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <a href="index.html" class="logo footer-logo">
+        <span class="logo-icon"><i data-lucide="paw-print"></i></span>
+        PetConnect
+    </a>
+    <p>Give love. Find love. Adopt.</p>
+    <p class="copyright">© 2026 PetConnect. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>
