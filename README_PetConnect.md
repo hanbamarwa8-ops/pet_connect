@@ -89,5 +89,4 @@ Les cartes sont créées dynamiquement avec JavaScript. Le bouton **Adopt** ouvr
 - La fenêtre de demande d'adoption utilise le mécanisme CSS `:target`, sans JavaScript dédié à son ouverture.
 
 ## 8. Auteur
-
 Projet pédagogique **PetConnect**.
